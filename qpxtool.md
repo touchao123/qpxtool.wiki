@@ -22,3 +22,7 @@ Extended DVD Scan
 Infos about inserted media DVD-RW
 
 ![](http://qpxtool.sourceforge.net/qfiles/snapshots/DeviceInfo.png)
+Device Info of Plextor PX-760A
+
+![](http://qpxtool.sourceforge.net/qfiles/snapshots/big_DeviceControls.png)
+Device Controls to get full control over your device
